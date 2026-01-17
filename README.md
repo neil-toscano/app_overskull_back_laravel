@@ -11,7 +11,8 @@ API REST desarrollada en Laravel para la gestión de inventario de Overskull. Pr
 
 1. **Instalar dependencias**
    ```bash
-   composer install ```
+   composer install 
+   ```
 
 2. **Configurar el entorno: renombrar el env.example a .env y poner credenciales de mysql**
 
